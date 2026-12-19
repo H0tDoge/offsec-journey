@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "d18b5fcdbc26370f",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f6fea60f0485238",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a354ff3a61aed793",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/networking.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "networking"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "68a50d6efba490b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "a6fc99354cbe6504",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c81ea8cdda106c82",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4701825855b78009",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7bdeb7665e030808",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "e3a16a218bbf0fc8",
+    "type": "split",
+    "children": [
+      {
+        "id": "cd30899f2eecf358",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d52a53fddf5ac39",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "10e4f066387502c6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "12e51d1af46a7eb5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "52b312f8428d7401",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7ae1893b573e2bbe",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a354ff3a61aed793",
+  "lastOpenFiles": [
+    "notes/web.md",
+    "notes/networking.md",
+    "notes/reversing.md",
+    "notes/Windows.md",
+    "notes/linux.md",
+    "tools/Nmap.md",
+    "development/JavaScript/theory.md",
+    "development/SQL/theory.md",
+    "vps-recon-test/02-enumaration/web-applications.md",
+    "vps-recon-test/01-recon/Services.md",
+    "vps-recon-test/01-recon/Network.md",
+    "vps-recon-test/01-recon/DNS.md",
+    "vps-recon-test/00-scope/rules-of-engagement.md",
+    "development/SQL",
+    "development/JavaScript/practice",
+    "development/C/theory.md",
+    "development/JavaScript",
+    "development/C/practice/first_test.c",
+    "development/C/practice/test.c",
+    "assets/images/Pasted image 20261122152348.png",
+    "assets/images/Pasted image 20261122161530.png",
+    "assets/images/Pasted image 20261122160846.png",
+    "assets/images/Pasted image 20261122154803.png",
+    "assets/images/Pasted image 20261122154740.png",
+    "assets/images/Pasted image 20261122152903.png",
+    "assets/images/Pasted image 20261122151731.png",
+    "2026-11-20.md",
+    "assets/images/Pasted image 20261122151659.png",
+    "assets/images/Pasted image 20261122151349.png",
+    "assets/images/Pasted image 20261122142814.png",
+    "assets/images/resources.md",
+    "assets/images/roadmap.md",
+    "assets/images/Untitled.base",
+    "vps-recon-test/02-enumaration",
+    "Untitled.canvas",
+    "Untitled 1.base",
+    "Untitled",
+    "assets/images/README.md",
+    "basic-recon test",
+    "development/Python/theory.md",
+    "development/Bash/theory.md",
+    "Networking/IP Addresses.md",
+    "vps-pentest/00-scope/rules-of-engagement 1.md",
+    "OSI Model.md",
+    "Untitled.md",
+    "Welcome.md"
+  ]
+}

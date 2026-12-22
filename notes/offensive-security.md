@@ -1,0 +1,6 @@
+
+# Active vs Passive reconnaissance
+
+Active recon is ...
+Passive recon is ...
+

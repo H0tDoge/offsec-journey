@@ -1,0 +1,2 @@
+-  Create my own images and replace the other ones
+-  Explain active vs passive recon

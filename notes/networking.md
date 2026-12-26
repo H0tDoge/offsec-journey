@@ -36,7 +36,7 @@ In order to map these two identifiers together (IP address and MAC address), ARP
 
 When an **ARP request** is sent, a message is broadcasted to ask which MAC address owns a specific IP address. Only the device with that IP responds with an **ARP reply** containing its MAC address. The requesting device then stores this mapping in its **ARP cache** for future use.
 
-![[Pasted image 20261221064246.png]]
+![](../assets/images/ARP.png)
 
 ### DHCP
 
@@ -44,7 +44,7 @@ A **DHCP** (Dynamic Host Configuration Protocol) server, is a server used to ass
 
 When a device joins a network it will send a request (DHCP **Discover**) to see if any DHCP servers are on the network. If so the DHCP server will reply back with an IP address the device could use (DHCP **Offer**). The device will then send a replay confirming it wants the IP address (DHCP **Request**), and finally the DHCP server sends a reply acknowledging this has been completed and that it can start using the IP address (DHCP **ACK**). 
 
-![[Pasted image 20261221065716.png]]
+![](../assets/images/DHCP.png)
 
 
 ---

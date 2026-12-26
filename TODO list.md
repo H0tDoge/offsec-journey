@@ -1,2 +1,4 @@
--  Create my own images and replace the other ones (gl)
--  Finish explaining the OSI model
+- [ ]  Create my own images and replace the other ones (gl)
+- [ ] Finish explaining the OSI model
+- [ ] Add ressources in "ressources"
+- [ ] Fix image paths

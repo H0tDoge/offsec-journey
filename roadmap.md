@@ -33,5 +33,5 @@
 - [ ] -
 
 ## Malware
+- [ ] Get better at C / learn C++
 - [ ] Windows internals basics
-- [ ] -

@@ -366,6 +366,8 @@ You can use the `nslookup` command to query DNS records and retrieve information
 
 ## Layer 7 : Application
 
+
+
 ## Layer 6 : Presentation
 
 ## Layer 5 : Session
@@ -374,6 +376,18 @@ You can use the `nslookup` command to query DNS records and retrieve information
 
 ## Layer 3 : Network
 
+
+
 ## Layer 2 : Data Link
 
+That layer is the one that serves as bridge between physical and network layer, it uses MAC addresses to 
+
 ## Layer 1 : Physical
+
+This is the lowest layer, the hardware layer. At that layer networking devices use electronic signals to transfer data between each other in a binary numbering system (1's and 0's).
+
+Typical equipment for that level are hubs and cables.
+
+## Sockets
+
+[[development/Python/theory|Explained basics here]]

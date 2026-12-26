@@ -1,2 +1,2 @@
--  Create my own images and replace the other ones
--  Explain active vs passive recon
+-  Create my own images and replace the other ones (gl)
+-  Finish explaining the OSI model
